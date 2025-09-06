@@ -12,10 +12,10 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Features
 
-- Modern and responsive design
-- Built with Next.js 14+ and TypeScript
-- Optimized performance and SEO
-- Clean and maintainable code structure
+- Modern and responsive design.
+- Built with Next.js 14+ and TypeScript.
+- Optimized performance and SEO.
+- Clean and maintainable code structure.
 
 ## Getting Started
 
